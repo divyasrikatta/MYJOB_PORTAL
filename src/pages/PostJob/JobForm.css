@@ -1,0 +1,86 @@
+.job-form-page {
+    background-color: hsl(var(--background));
+    min-height: 100vh;
+  }
+  
+  .job-form-layout {
+    display: flex;
+  }
+  
+  .job-form-content {
+    flex: 1;
+    padding: 2rem;
+  }
+  
+  .job-form-title {
+    font-weight: 600;
+    margin-bottom: 2rem;
+  }
+  
+  .job-form-card {
+    background-color: white;
+    border-radius: 8px;
+    padding: 2rem;
+  }
+  
+  .job-form-fields {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  
+  .job-form-grid-2 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  @media (min-width: 768px) {
+    .job-form-grid-2 {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+  
+  .job-form-grid-3 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  @media (min-width: 768px) {
+    .job-form-grid-3 {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  
+  .job-form-section-title {
+    font-weight: 600;
+    margin-top: 1rem;
+  }
+  
+  .job-form-radio-label {
+    font-weight: 600;
+    margin-bottom: 1rem;
+  }
+  
+  .job-form-radio-description {
+    color: hsl(var(--muted-foreground));
+  }
+  
+  .job-form-submit {
+    text-transform: none;
+    padding: 0.75rem 2rem;
+    background-color: hsl(var(--primary));
+    font-size: 0.95rem;
+    align-self: flex-start;
+    margin-top: 1rem;
+  }
+  
+  .job-form-submit:hover {
+    background-color: hsl(var(--primary-hover));
+  }
+  
+  .job-form-currency {
+    color: hsl(var(--muted-foreground));
+  }
+  

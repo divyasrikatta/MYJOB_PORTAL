@@ -1,0 +1,28 @@
+.account-tab-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    margin-bottom: 24px;
+  }
+  
+  @media (max-width: 960px) {
+    .account-tab-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  
+  .account-tab-single {
+    margin-bottom: 24px;
+  }
+  
+  .account-tab-button {
+    text-transform: none;
+    background-color: hsl(var(--primary));
+    color: hsl(var(--primary-foreground));
+    padding: 12px 32px;
+  }
+  
+  .account-tab-button:hover {
+    background-color: hsl(var(--primary) / 0.9);
+  }
+  

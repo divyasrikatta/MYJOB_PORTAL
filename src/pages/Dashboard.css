@@ -1,0 +1,156 @@
+.dashboard-page {
+    background-color: hsl(var(--background));
+    min-height: 100vh;
+  }
+  
+  .dashboard-layout {
+    display: flex;
+  }
+  
+  .dashboard-content {
+    flex: 1;
+    padding: 2rem;
+  }
+  
+  .dashboard-welcome {
+    margin-bottom: 1.5rem;
+  }
+  
+  .dashboard-title {
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+  }
+  
+  .dashboard-subtitle {
+    color: hsl(var(--muted-foreground));
+  }
+  
+  .dashboard-stats {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+  }
+  
+  @media (min-width: 768px) {
+    .dashboard-stats {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+  
+  .dashboard-stat-card-blue {
+    background-color: #E3F2FD;
+    border: none;
+  }
+  
+  .dashboard-stat-card-yellow {
+    background-color: #FFF8E1;
+    border: none;
+  }
+  
+  .dashboard-stat-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .dashboard-stat-number {
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+  }
+  
+  .dashboard-stat-label {
+    color: hsl(var(--muted-foreground));
+  }
+  
+  .dashboard-stat-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 8px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .dashboard-jobs-card {
+    background-color: white;
+    border-radius: 8px;
+    padding: 1.5rem;
+  }
+  
+  .dashboard-jobs-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+  }
+  
+  .dashboard-jobs-title {
+    font-weight: 600;
+  }
+  
+  .dashboard-view-all {
+    text-transform: none;
+    color: hsl(var(--primary));
+    font-size: 0.9rem;
+  }
+  
+  .dashboard-table-header {
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: hsl(var(--muted-foreground));
+  }
+  
+  .dashboard-table-row:hover {
+    background-color: hsl(var(--secondary));
+  }
+  
+  .dashboard-job-title {
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+  }
+  
+  .dashboard-job-meta {
+    color: hsl(var(--muted-foreground));
+  }
+  
+  .dashboard-chip-active {
+    background-color: #E8F5E9;
+    color: #2E7D32;
+    font-weight: 500;
+    font-size: 0.75rem;
+  }
+  
+  .dashboard-chip-expire {
+    background-color: #FFEBEE;
+    color: #C62828;
+    font-weight: 500;
+    font-size: 0.75rem;
+  }
+  
+  .dashboard-applications {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  
+  .dashboard-actions {
+    display: flex;
+    gap: 0.5rem;
+  }
+  
+  .dashboard-view-button {
+    text-transform: none;
+    background-color: hsl(var(--primary));
+    font-size: 0.85rem;
+  }
+  
+  .dashboard-view-button:hover {
+    background-color: hsl(var(--primary-hover));
+  }
+  
+  .dashboard-menu-item {
+    font-size: 0.875rem;
+  }
+  

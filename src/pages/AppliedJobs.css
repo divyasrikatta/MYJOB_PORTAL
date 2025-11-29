@@ -1,0 +1,10 @@
+.page-title {
+  margin-bottom: 24px;
+  font-weight: 600;
+}
+
+.jobs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}

@@ -1,0 +1,55 @@
+.setup-tabs {
+    display: flex;
+    gap: 0.5rem;
+    border-bottom: 2px solid hsl(var(--border));
+    margin-bottom: 3rem;
+    flex-wrap: wrap;
+  }
+  
+  .setup-tab {
+    display: flex;
+    gap: 0.5rem;
+    padding: 1rem 1.5rem;
+    background: none;
+    border: none;
+    margin:0 auto;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -2px;
+    cursor: pointer;
+    color: hsl(var(--muted-foreground));
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: all 0.2s;
+  }
+  
+  .setup-tab:hover {
+    color: hsl(var(--foreground));
+  }
+  
+  .setup-tab-active {
+    color: hsl(var(--primary));
+    border-bottom-color: hsl(var(--primary));
+  }
+  
+  .setup-tab-icon {
+    display: flex;
+    align-items: center;
+    font-size: 1.25rem;
+  }
+  
+  .setup-tab-label {
+    white-space: nowrap;
+  }
+  
+  @media (max-width: 768px) {
+    .setup-tabs {
+      overflow-x: auto;
+      flex-wrap: nowrap;
+    }
+    
+    .setup-tab {
+      padding: 0.875rem 1rem;
+      font-size: 0.875rem;
+    }
+  }
+  

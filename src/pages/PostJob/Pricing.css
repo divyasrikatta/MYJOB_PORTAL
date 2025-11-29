@@ -1,0 +1,142 @@
+.pricing-page {
+    background-color: hsl(var(--background));
+    min-height: 100vh;
+  }
+  
+  .pricing-layout {
+    display: flex;
+  }
+  
+  .pricing-content {
+    flex: 1;
+    padding: 2rem;
+  }
+  
+  .pricing-header {
+    margin-bottom: 2rem;
+  }
+  
+  .pricing-title {
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+  }
+  
+  .pricing-subtitle {
+    color: hsl(var(--muted-foreground));
+  }
+  
+  .pricing-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  @media (min-width: 768px) {
+    .pricing-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  
+  .pricing-card {
+    position: relative;
+    border: 1px solid hsl(var(--border));
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+  }
+  
+  .pricing-card:hover {
+    border-color: #1366d9;
+    box-shadow: 0 6px 18px rgba(19, 102, 217, 0.2);
+    transform: translateY(-4px);
+  }
+  
+  .pricing-card-recommended {
+    border: 2px solid #1366d9;
+    box-shadow: 0 6px 18px rgba(19, 102, 217, 0.3);
+  }
+  
+  .pricing-card-recommended .pricing-badge {
+    background-color: #1366d9;
+  }
+  
+  .pricing-badge {
+    position: absolute;
+    top: -14px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #1f2937;
+    color: white;
+    padding: 0.35rem 1.25rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+  }
+  
+  .pricing-card-content {
+    padding: 1.5rem;
+  }
+  
+  .pricing-plan-name {
+    font-weight: 600;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+  }
+  
+  .pricing-plan-description {
+    color: hsl(var(--muted-foreground));
+    margin-bottom: 1rem;
+    font-size: 0.85rem;
+    min-height: 40px;
+  }
+  
+  .pricing-price {
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+    color: hsl(var(--primary));
+  }
+  
+  .pricing-period {
+    color: hsl(var(--muted-foreground));
+    font-weight: 400;
+    font-size: 1rem;
+  }
+  
+  .pricing-features {
+    margin: 1.5rem 0;
+  }
+  
+  .pricing-feature-item {
+    padding: 0.25rem 0;
+  }
+  
+  .pricing-feature-icon {
+    min-width: 32px;
+  }
+  
+  .pricing-feature-text {
+    font-size: 0.85rem;
+  }
+  
+  .pricing-button {
+    text-transform: none;
+    padding: 0.75rem;
+    font-size: 0.9rem;
+  }
+  
+  .pricing-button-recommended {
+    background-color: hsl(var(--primary));
+    border-color: hsl(var(--primary));
+  }
+  
+  .pricing-button-recommended:hover {
+    background-color: hsl(var(--primary-hover));
+  }
+  
+  .pricing-button-outlined {
+    border-color: hsl(var(--border));
+  }
+  
+  .pricing-button-outlined:hover {
+    background-color: hsl(var(--primary-light));
+  }
+  

@@ -1,0 +1,135 @@
+.sidebar-container {
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 120px;
+    padding-bottom: 8px;
+}
+.select-search-group {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    width: 100%;
+    max-width: 520px;
+  }
+  .select-box {
+    min-width: 120px;
+    background: #F3F4F6;
+    border: 1px solid #E5E7EB;
+    border-radius: 8px 0 0 8px;
+    padding: 8px 12px;
+  }
+  .search-box {
+    position: relative;
+    border-radius: 0 8px 8px 0;
+    background: #ffffff;
+    border: 1px solid #E5E7EB;
+    width: 100%;
+    display: flex;
+    align-items: center;
+  }
+  .search-icon {
+    padding-left: 16px;
+    padding-right: 8px;
+    color: #6B7280;
+  }
+  .search-input {
+    color: #111827;
+    width: 100%;
+    padding: 10px 12px;
+    border: none;
+    outline: none;
+    background: transparent;
+  }
+  
+  .appbar-offset {
+    top: 48px !important; /* TopNav height (48px) */
+  }
+  
+  .main-content {
+    margin-top: 112px; /* TopNav (48) + AppBar (64) */
+  }
+  
+  /* Global helpers and responsive alignment with drawer */
+  * {
+    box-sizing: border-box;
+  }
+  html, body, #root {
+    height: 100%;
+    margin: 0;
+  }
+  
+  :root {
+    --drawer-width: 280px;
+  }
+  
+  .MuiDrawer-paper {
+    box-sizing: border-box;
+    width: var(--drawer-width) !important;
+  }
+  
+  .dashboard-drawer{
+    margin-top: 120px;
+  }
+  
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sidebar-nav-item {
+  border-radius: 8px;
+  padding: 4px 12px;
+  color: #475467;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.sidebar-nav-item:hover {
+  background-color: rgba(19, 102, 217, 0.08);
+  color: #0d4fb3;
+}
+
+.sidebar-nav-item.active {
+  background-color: #1366d9;
+  color: #ffffff;
+}
+
+.sidebar-nav-item.active .sidebar-nav-text {
+  color: #ffffff;
+}
+
+.sidebar-nav-text {
+  font-size: 0.95rem;
+  color: inherit;
+}
+
+.sidebar-nav-item.active .MuiListItemIcon-root,
+.sidebar-nav-item:hover .MuiListItemIcon-root {
+  color: inherit;
+}
+
+  /* On medium+ screens, shift the appbar and main content so they align with the drawer */
+  @media (min-width: 900px) {
+    /* AppBar should span the full width of the page (start at left edge) */
+    .appbar-offset {
+      left: 0 !important;
+      width: 100% !important;
+    }
+  
+    .main-content {
+      margin-top: 112px;
+      margin-left: var(--drawer-width);
+      width: calc(100% - var(--drawer-width));
+    }
+  }
+  
+  /* Make top links wrap on small screens */
+  @media (max-width: 600px) {
+    .top-links {
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .top-header { height: auto; padding: 6px 0; }
+  }
+  
+  

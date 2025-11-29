@@ -1,0 +1,14 @@
+.footer {
+    padding: 1rem;
+    text-align: center;
+    background: white;
+    border-top: 1px solid hsl(var(--border));
+    margin-top: auto;
+  }
+  
+  .footer-text {
+    font-size: 0.875rem;
+    color: hsl(var(--muted-foreground));
+    margin: 0;
+  }
+  

@@ -1,0 +1,98 @@
+.secondary-header-appbar {
+  top: 40px !important;
+  background: #ffffff !important;
+  color: #111827 !important;
+  border-bottom: 1px solid #e5e7eb;
+  z-index: 1300 !important;
+}
+
+.secondary-header-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 16px;
+}
+
+.secondary-header-menuButton {
+  margin-right: 8px;
+  color: #0f172a !important;
+}
+
+@media (min-width: 900px) {
+  .secondary-header-menuButton {
+    display: none !important;
+  }
+
+  .secondary-header-appbar {
+    left: 0 !important;
+    width: 100% !important;
+  }
+}
+
+.secondary-header-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.secondary-header-brandIcon {
+  color: #1366d9;
+  font-size: 32px !important;
+}
+
+.secondary-header-brandButton {
+  text-transform: none !important;
+  padding: 0 !important;
+  min-width: 0 !important;
+}
+
+.secondary-header-brandButton:hover {
+  background: transparent !important;
+}
+
+.secondary-header-searchGroup {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  flex: 1;
+  max-width: 520px;
+}
+
+.secondary-header-countrySelect {
+  min-width: 120px;
+  background: #f9fafb;
+  border-radius: 8px 0 0 8px;
+}
+
+.secondary-header-countrySelect .MuiSelect-select {
+  padding: 10px 12px;
+}
+
+.secondary-header-searchBox {
+  display: flex;
+  align-items: center;
+  border: 1px solid #e5e7eb;
+  border-left: none;
+  border-radius: 0 8px 8px 0;
+  background: #ffffff;
+  flex: 1;
+  min-width: 200px;
+}
+
+.secondary-header-searchIcon {
+  color: #6b7280;
+  margin-left: 12px;
+  margin-right: 6px;
+}
+
+.secondary-header-input .MuiInputBase-input {
+  padding: 10px 12px;
+}
+
+.secondary-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-left: auto;
+}
+

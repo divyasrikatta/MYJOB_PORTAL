@@ -1,0 +1,12 @@
+.page-title {
+  margin-bottom: 24px;
+  font-weight: 600;
+}
+
+.stats-grid .MuiCard-root {
+  height: 100%;
+}
+
+.recent-activity {
+  margin-top: 16px;
+}

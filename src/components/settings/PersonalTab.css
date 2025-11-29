@@ -1,0 +1,334 @@
+.personal-tab-section-title {
+    font-weight: 600;
+    font-size: 1.125rem;
+    margin-bottom: 24px;
+    color: hsl(var(--foreground));
+  }
+  
+  .personal-tab-basic-info {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 24px;
+    margin-bottom: 32px;
+  }
+  
+  @media (max-width: 960px) {
+    .personal-tab-basic-info {
+      grid-template-columns: 1fr;
+    }
+  }
+  
+  .personal-tab-profile-picture {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .personal-tab-label {
+    font-weight: 500;
+    margin-bottom: 8px;
+    color: hsl(var(--foreground));
+  }
+  
+  .personal-tab-upload-box {
+    border: 2px dashed hsl(var(--border));
+    border-radius: 8px;
+    padding: 24px 16px;
+    text-align: center;
+    background-color: hsl(var(--muted) / 0.3);
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  
+  .personal-tab-upload-box:hover {
+    border-color: hsl(var(--primary));
+    background-color: hsl(var(--accent) / 0.5);
+  }
+  
+  .personal-tab-upload-icon {
+    width: 48px;
+    height: 48px;
+    margin: 0 auto 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: hsl(var(--muted-foreground));
+  }
+  
+  .personal-tab-upload-icon svg {
+    font-size: 32px;
+  }
+  
+  .personal-tab-upload-title {
+    font-weight: 600;
+    margin-bottom: 4px;
+    color: hsl(var(--foreground));
+  }
+  
+  .personal-tab-upload-subtitle {
+    color: hsl(var(--muted-foreground));
+    font-size: 0.875rem;
+    display: block;
+  }
+  
+  .personal-tab-upload-subtitle-small {
+    color: hsl(var(--muted-foreground));
+    font-size: 0.75rem;
+    display: block;
+    margin-top: 8px;
+    line-height: 1.4;
+  }
+  
+  .personal-tab-profile-preview {
+    width: 100%;
+    height: 100%;
+    min-height: 180px;
+  }
+  
+  .personal-tab-selected-file {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .personal-tab-fields {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  
+  @media (max-width: 960px) {
+    .personal-tab-fields {
+      grid-template-columns: 1fr;
+    }
+  }
+  
+  .personal-tab-field-group {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .personal-tab-field-group-full {
+    grid-column: 1 / -1;
+  }
+  
+  .personal-tab-link-icon {
+    color: hsl(var(--muted-foreground));
+    margin-right: 8px;
+  }
+  
+  .personal-tab-button {
+    text-transform: none;
+    background-color: hsl(var(--primary));
+    color: hsl(var(--primary-foreground));
+    padding: 12px 32px;
+    font-weight: 500;
+    border-radius: 6px;
+  }
+  
+  .personal-tab-button:hover {
+    background-color: hsl(var(--primary) / 0.9);
+  }
+  
+  .personal-tab-resume-section {
+    margin-top: 48px;
+  }
+  
+  .personal-tab-resume-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 16px;
+  }
+  
+  @media (max-width: 1200px) {
+    .personal-tab-resume-list {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .personal-tab-resume-list {
+      grid-template-columns: 1fr;
+    }
+  }
+  
+  .personal-tab-resume-card {
+    border: 1px solid hsl(var(--border));
+    border-radius: 8px;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: hsl(var(--background));
+    transition: all 0.2s;
+  }
+  
+  .personal-tab-resume-card:hover {
+    border-color: hsl(var(--primary) / 0.5);
+    box-shadow: 0 2px 8px hsl(var(--primary) / 0.1);
+  }
+  
+  .personal-tab-resume-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  
+  .personal-tab-resume-icon {
+    width: 48px;
+    height: 48px;
+    background-color: hsl(var(--primary) / 0.1);
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: hsl(var(--primary));
+  }
+  
+  .personal-tab-resume-name {
+    font-weight: 500;
+    color: hsl(var(--foreground));
+  }
+  
+  .personal-tab-resume-size {
+    color: hsl(var(--muted-foreground));
+    font-size: 0.875rem;
+  }
+  
+  .personal-tab-menu-button {
+    color: hsl(var(--muted-foreground));
+  }
+  
+  .personal-tab-menu-button:hover {
+    background-color: hsl(var(--muted));
+  }
+  
+  .personal-tab-add-resume-box {
+    border: 2px dashed hsl(var(--border));
+    border-radius: 8px;
+    padding: 32px;
+    text-align: center;
+    background-color: hsl(var(--muted) / 0.3);
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .personal-tab-add-resume-box:hover {
+    border-color: hsl(var(--primary));
+    background-color: hsl(var(--accent) / 0.5);
+  }
+  
+  .personal-tab-add-icon {
+    color: hsl(var(--primary));
+    font-size: 32px;
+  }
+  
+  .personal-tab-add-title {
+    font-weight: 500;
+    color: hsl(var(--foreground));
+  }
+  
+  .personal-tab-add-subtitle {
+    color: hsl(var(--muted-foreground));
+    font-size: 0.875rem;
+  }
+  
+  .personal-tab-menu-item-edit {
+    color: hsl(var(--primary));
+  }
+  
+  .personal-tab-menu-item-delete {
+    color: hsl(var(--destructive));
+  }
+  
+  .personal-tab-dialog-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 24px;
+    border-bottom: 1px solid hsl(var(--border));
+    font-weight: 600;
+  }
+  
+  .personal-tab-dialog-close {
+    margin-left: auto;
+  }
+  
+  .personal-tab-dialog-content {
+    padding: 24px;
+  }
+  
+  .personal-tab-dialog-field {
+    margin-bottom: 24px;
+  }
+  
+  .personal-tab-dialog-upload-section {
+    margin-top: 24px;
+  }
+  
+  .personal-tab-dialog-upload-label {
+    font-weight: 500;
+    margin-bottom: 12px;
+    display: block;
+    color: hsl(var(--foreground));
+  }
+  
+  .personal-tab-dialog-upload-box {
+    border: 2px dashed hsl(var(--border));
+    border-radius: 8px;
+    padding: 40px 24px;
+    text-align: center;
+    background-color: hsl(var(--muted) / 0.3);
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  
+  .personal-tab-dialog-upload-box:hover {
+    border-color: hsl(var(--primary));
+    background-color: hsl(var(--accent) / 0.5);
+  }
+  
+  .personal-tab-dialog-upload-icon {
+    color: hsl(var(--muted-foreground));
+    font-size: 48px;
+    margin-bottom: 16px;
+  }
+  
+  .personal-tab-dialog-upload-text {
+    color: hsl(var(--foreground));
+    margin-bottom: 8px;
+  }
+  
+  .personal-tab-dialog-upload-hint {
+    color: hsl(var(--muted-foreground));
+    font-size: 0.875rem;
+  }
+  
+  .personal-tab-dialog-actions {
+    padding: 16px 24px;
+    border-top: 1px solid hsl(var(--border));
+    gap: 12px;
+  }
+  
+  .personal-tab-dialog-cancel {
+    text-transform: none;
+    color: hsl(var(--foreground));
+    border: 1px solid hsl(var(--border));
+  }
+  
+  .personal-tab-dialog-submit {
+    text-transform: none;
+    background-color: hsl(var(--primary));
+    color: hsl(var(--primary-foreground));
+    padding: 8px 24px;
+  }
+  
+  .personal-tab-dialog-submit:hover {
+    background-color: hsl(var(--primary) / 0.9);
+  }
+  

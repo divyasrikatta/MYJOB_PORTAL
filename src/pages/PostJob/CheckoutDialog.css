@@ -1,0 +1,335 @@
+.checkout-dialog .MuiDialog-paper {
+    border-radius: 8px;
+    max-width: 900px;
+  }
+  
+  .checkout-dialog-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 32px;
+    border-bottom: 1px solid #e0e0e0;
+    font-size: 24px;
+    font-weight: 600;
+  }
+  
+  .checkout-close-btn {
+    color: #666;
+  }
+  
+  .checkout-dialog-content {
+    padding: 0 !important;
+  }
+  
+  .checkout-container {
+    display: flex;
+    min-height: 500px;
+  }
+  
+  .checkout-left {
+    flex: 1;
+    padding: 32px;
+    border-right: 1px solid #E5E7EB;
+    background-color: #FFFFFF;
+  }
+  
+  .checkout-right {
+    width: 380px;
+    padding: 32px;
+    background-color: #fafafa;
+  }
+  
+  .checkout-section-title {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 24px;
+    color: #111827;
+  }
+  
+  .checkout-tabs {
+    margin-bottom: 24px;
+    border-bottom: 2px solid #e0e0e0;
+  }
+  
+  .checkout-tab {
+    text-transform: none;
+    font-weight: 500;
+    font-size: 14px;
+    min-height: 48px;
+    color: #6B7280;
+    padding: 12px 16px;
+  }
+  
+  .checkout-tab.Mui-selected {
+    color: #1366D9;
+    font-weight: 600;
+  }
+  
+  .checkout-payment-content {
+    margin-top: 24px;
+  }
+  
+  .checkout-radio-group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .checkout-radio-group .MuiFormControlLabel-root {
+    margin-left: 0;
+    margin-right: 0;
+  }
+  
+  .checkout-saved-card {
+    border: 1px solid #E5E7EB;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 12px;
+    background-color: #FFFFFF;
+  }
+  
+  .checkout-saved-card .MuiFormControlLabel-root {
+    align-items: flex-start;
+    margin-left: -8px;
+  }
+  
+  .checkout-saved-card .MuiRadio-root {
+    color: #6B7280;
+    padding: 8px;
+  }
+  
+  .checkout-saved-card .Mui-checked {
+    color: #1366D9;
+  }
+  
+  .saved-card-info {
+    width: 100%;
+  }
+  
+  .saved-card-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-left: 8px;
+  }
+  
+  .card-logo {
+    width: 48px;
+    height: 28px;
+    object-fit: contain;
+  }
+  
+  .saved-card-details {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  
+  .card-label {
+    color: #6B7280;
+    font-size: 12px;
+    font-weight: 500;
+    margin-bottom: 2px;
+  }
+  
+  .card-number,
+  .card-holder {
+    color: #111827;
+    font-weight: 500;
+    font-size: 14px;
+  }
+  
+  .checkout-new-card {
+    border: 1px solid #E5E7EB;
+    border-radius: 8px;
+    padding: 16px;
+    background-color: #FFFFFF;
+  }
+  
+  .checkout-new-card .MuiFormControlLabel-root {
+    margin-left: -8px;
+  }
+  
+  .checkout-new-card .MuiRadio-root {
+    color: #6B7280;
+    padding: 8px;
+  }
+  
+  .checkout-new-card .Mui-checked {
+    color: #1366D9;
+  }
+  
+  .new-card-radio .MuiFormControlLabel-label {
+    font-weight: 500;
+    font-size: 14px;
+    color: #111827;
+    margin-left: 4px;
+  }
+  
+  .checkout-card-inputs {
+    margin-top: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .checkout-input {
+    background-color: #FFFFFF;
+  }
+  
+  .checkout-input .MuiOutlinedInput-root {
+    border-radius: 8px;
+  }
+  
+  .checkout-input .MuiInputLabel-root {
+    font-size: 14px;
+    color: #6B7280;
+  }
+  
+  .checkout-input .MuiOutlinedInput-input {
+    font-size: 14px;
+    padding: 12px 14px;
+  }
+  
+  .checkout-card-row {
+    display: flex;
+    gap: 12px;
+  }
+  
+  .checkout-card-number {
+    flex: 2;
+  }
+  
+  .checkout-expiry,
+  .checkout-cvc {
+    flex: 1;
+  }
+  
+  .checkout-paypal-content {
+    padding: 40px;
+    text-align: center;
+    color: #666;
+  }
+  
+  .checkout-summary {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  
+  .summary-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #E5E7EB;
+  }
+  
+  .summary-label {
+    color: #6B7280;
+    font-size: 14px;
+    font-weight: 400;
+  }
+  
+  .summary-plan {
+    color: #111827;
+    font-weight: 600;
+  }
+  
+  .summary-price {
+    color: #111827;
+    font-weight: 600;
+    font-size: 16px;
+  }
+  
+  .summary-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 0;
+  }
+  
+  .summary-total-label {
+    font-size: 16px;
+    font-weight: 600;
+    color: #111827;
+  }
+  
+  .summary-total-amount {
+    font-size: 18px;
+    font-weight: 700;
+    color: #111827;
+  }
+  
+  .checkout-choose-btn {
+    background-color: #1366D9 !important;
+    color: #FFFFFF !important;
+    text-transform: none;
+    font-weight: 600;
+    padding: 14px 24px;
+    font-size: 16px;
+    border-radius: 8px;
+    box-shadow: none !important;
+    margin-top: 8px;
+  }
+  
+  .checkout-choose-btn:hover {
+    background-color: #0D4FB3 !important;
+  }
+  
+  .checkout-expiry-note {
+    color: #6B7280;
+    text-align: center;
+    display: block;
+    font-size: 12px;
+    margin-top: 16px;
+    line-height: 1.5;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .checkout-container {
+      flex-direction: column;
+    }
+  
+    .checkout-left {
+      border-right: none;
+      border-bottom: 1px solid #e0e0e0;
+    }
+  
+    .checkout-right {
+      width: 100%;
+    }
+  
+    .checkout-card-row {
+      flex-direction: column;
+    }
+  
+    .checkout-card-number,
+    .checkout-expiry,
+    .checkout-cvc {
+      flex: 1;
+    }
+  
+    .saved-card-header {
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .checkout-dialog-title {
+      padding: 16px;
+      font-size: 20px;
+    }
+  
+    .checkout-left,
+    .checkout-right {
+      padding: 20px;
+    }
+  
+    .checkout-section-title {
+      font-size: 16px;
+    }
+  }
+  

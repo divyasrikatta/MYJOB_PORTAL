@@ -1,0 +1,42 @@
+.jobcard {
+  margin: 0;
+  border: 0px solid #E5E7EB;
+  transition: box-shadow .15s ease, border-color .15s ease, transform .12s ease;
+ 
+}
+.jobcard + .jobcard {
+  border-top: none;
+}
+.jobcard:hover {
+  border: 1px solid #1366D9; 
+  box-shadow: 0 4px 24px rgba(13, 103, 217, 0.08);
+  transform: translateY(-2px);
+}
+.jobcard.highlighted {
+  border-color: #E5E7EB;
+}
+.jobcard .jobcard-row { 
+  display:flex; 
+  align-items:flex-start; 
+  gap: 16px; 
+}
+.jobcard .avatar-box 
+{
+   width:56px;
+    height:56px; 
+    border-radius:5px;
+     display:flex; 
+     align-items:center; 
+     justify-content:center; 
+     flex-shrink:0;
+      color:#fff;
+     }
+.jobcard .jobcard-actions { 
+  display:flex;
+   gap:8px; 
+   align-items:center; }
+.jobcard .jobchip { 
+  font-size:0.75rem; 
+  color:#fff; 
+  background:#3B82F6; 
+}
